@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="description"
+    content="Complete the Wisdom - A word puzzle game featuring Islamic hadiths from Mizan al Hikmah">
+  <title>Complete the Wisdom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Age Selection Screen -->
+  <div id="age-screen" class="screen active">
+    <div class="age-content">
+      <div class="age-header">
+        <span class="age-logo">📜</span>
+        <h1>Complete the Wisdom</h1>
+        <p class="age-subtitle">Choose your experience</p>
+      </div>
+
+      <div class="age-options">
+        <button class="age-card" id="kids-mode" data-mode="kids">
+          <div class="age-card-icon">🌟</div>
+          <div class="age-card-content">
+            <h2>Young Explorer</h2>
+            <p>Ages 6-10</p>
+            <span class="age-card-desc">Colorful & fun with simple words</span>
+          </div>
+          <div class="age-card-arrow">→</div>
+        </button>
+
+        <button class="age-card" id="teen-mode" data-mode="teen">
+          <div class="age-card-icon">📚</div>
+          <div class="age-card-content">
+            <h2>Wisdom Seeker</h2>
+            <p>Ages 10+</p>
+            <span class="age-card-desc">Full hadiths with deeper meanings</span>
+          </div>
+          <div class="age-card-arrow">→</div>
+        </button>
+      </div>
+
+      <p class="age-footer">Featuring hadiths from Mizan al Hikmah</p>
+    </div>
+  </div>
+
+  <!-- Start Screen -->
+  <div id="start-screen" class="screen">
+    <div class="start-content">
+      <div class="logo-container">
+        <span class="logo-emoji">🧩</span>
+        <h1>Complete the Wisdom</h1>
+        <p class="subtitle">Learn beautiful sayings by filling in the missing words!</p>
+      </div>
+
+      <div class="stats-preview">
+        <div class="stat">
+          <span class="stat-icon">⭐</span>
+          <span class="stat-value" id="total-stars">0</span>
+          <span class="stat-label">Stars</span>
+        </div>
+        <div class="stat">
+          <span class="stat-icon">🏆</span>
+          <span class="stat-value" id="best-streak">0</span>
+          <span class="stat-label">Best Streak</span>
+        </div>
+      </div>
+
+      <button id="play-btn" class="btn btn-primary btn-large">
+        <span>Play Now!</span>
+        <span class="btn-icon">🎮</span>
+      </button>
+
+      <div class="categories-preview">
+        <h3>Topics to Explore:</h3>
+        <div class="category-tags" id="category-tags">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+
+      <button id="change-mode-btn" class="btn btn-secondary btn-small">
+        <span>Change Mode</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="game-screen" class="screen">
+    <header class="game-header">
+      <button id="home-btn" class="btn btn-icon-only" aria-label="Go home">🏠</button>
+      <div class="score-display">
+        <span class="score-icon">⭐</span>
+        <span id="score">0</span>
+      </div>
+      <div class="streak-display">
+        <span class="streak-icon">🔥</span>
+        <span id="streak">0</span>
+      </div>
+      <div class="progress-display">
+        <span id="current-question">1</span>/<span id="total-questions">10</span>
+      </div>
+    </header>
+
+    <main class="game-main">
+      <div class="category-badge" id="category-badge">
+        <span class="category-emoji">💕</span>
+        <span class="category-name">Kindness</span>
+      </div>
+
+      <div class="hadith-card" id="hadith-card">
+        <div class="hadith-text" id="hadith-text">
+          <!-- Hadith with blank will appear here -->
+        </div>
+        <div class="hadith-speaker" id="hadith-speaker">
+          — Speaker Name
+        </div>
+        <button id="parent-view-btn" class="btn btn-secondary btn-small parent-view-btn"
+          title="View original Arabic and English">
+          <span>📖 See Original Text</span>
+          <span class="parent-btn-hint">Arabic & Full Translation</span>
+        </button>
+      </div>
+
+      <div class="word-options" id="word-options">
+        <!-- Word buttons will appear here -->
+      </div>
+
+      <div class="feedback" id="feedback">
+        <div class="feedback-content">
+          <span class="feedback-icon"></span>
+          <span class="feedback-text"></span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Celebration overlay -->
+    <div class="celebration" id="celebration">
+      <div class="confetti-container" id="confetti-container"></div>
+    </div>
+
+    <!-- Parent View Modal -->
+    <div id="parent-modal" class="modal-overlay">
+      <div class="modal-content">
+        <button id="close-modal-btn" class="modal-close" aria-label="Close">×</button>
+        <h3>📖 Full Hadith</h3>
+
+        <div class="modal-section">
+          <h4>Arabic Original</h4>
+          <p class="arabic-text" id="modal-arabic" dir="rtl"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>English Translation</h4>
+          <p id="modal-english"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Simplified for Kids</h4>
+          <p id="modal-simplified"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results Screen -->
+  <div id="results-screen" class="screen">
+    <div class="results-content">
+      <h2 class="results-title">Amazing Work! 🎉</h2>
+
+      <div class="results-stars">
+        <span class="big-star">⭐</span>
+        <span class="results-score" id="final-score">0</span>
+        <span class="results-label">Stars Earned</span>
+      </div>
+
+      <div class="results-stats">
+        <div class="result-stat">
+          <span class="result-icon">✅</span>
+          <span class="result-value" id="correct-count">0</span>
+          <span class="result-label">Correct</span>
+        </div>
+        <div class="result-stat">
+          <span class="result-icon">🔥</span>
+          <span class="result-value" id="max-streak">0</span>
+          <span class="result-label">Best Streak</span>
+        </div>
+      </div>
+
+      <div class="results-actions">
+        <button id="play-again-btn" class="btn btn-primary btn-large">
+          <span>Play Again!</span>
+          <span class="btn-icon">🔄</span>
+        </button>
+        <button id="home-from-results-btn" class="btn btn-secondary">
+          <span>Home</span>
+          <span class="btn-icon">🏠</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="hadiths.js"></script>
+  <script src="game.js"></script>
+</body>
+
+</html>

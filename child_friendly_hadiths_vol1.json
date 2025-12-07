@@ -1,0 +1,401 @@
+{
+    "source_file": "mizan_al_hikmah_vol1.json",
+    "description": "Child-appropriate hadiths extracted from Mizan al Hikmah Volume 1. Up to 5 hadiths selected per chapter based on: simple language, positive themes, and actionable teachings.",
+    "curation_notes": "Selected hadiths with straightforward language suitable for children. Avoided complex theological concepts, death-related topics, and adult themes. Future work: simplify Arabic translations for younger audiences.",
+    "field_descriptions": {
+        "simplified_translation": "A child-friendly version of the English translation. Leave empty until you add your own simplified version.",
+        "include_on_website": "Set to true to include this hadith on the website. Change to false to exclude it."
+    },
+    "chapters": [
+        {
+            "chapter_num": 1,
+            "chapter_title_en": "SELF-SACRIFICE",
+            "chapter_title_ar": "الإيثار",
+            "hadiths": [
+                {
+                    "hadith_num": 1,
+                    "section_num": 1,
+                    "section_title_en": "The Virtue of Self-Sacrifice",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الإِيثارُ أعلَى المَكارِمِ.",
+                    "english": "Imam Ali (AS) said, 'Self-sacrifice is the highest of virtues.'",
+                    "simplified_translation": "Putting others first is the highest goodness.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Sharing with others",
+                    "child_friendly_notes": "Teaching: It's good to share what you have with others, even if you want it for yourself.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 3,
+                    "section_num": 1,
+                    "section_title_en": "The Virtue of Self-Sacrifice",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الإِيثارُ أحسَنُ الإِحسانِ ، وأعلى‏ مَراتِبِ الإِيمانِ.",
+                    "english": "Imam Ali (AS) said, 'Self-sacrifice is the best kindness and the highest rank of belief.'",
+                    "simplified_translation": "Putting others first is the best kindness and the highest level of faith.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Kindness",
+                    "child_friendly_notes": "Teaching: Sharing with others is the best way to be kind.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 5,
+                    "section_num": 1,
+                    "section_title_en": "The Virtue of Self-Sacrifice",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : أفضَلُ السَّخاءِ الإِيثارُ.",
+                    "english": "Imam Ali (AS) said, 'The best form of generosity is self-sacrifice.'",
+                    "simplified_translation": "The best kind of generosity is putting others first.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Generosity",
+                    "child_friendly_notes": "Teaching: True generosity means giving to others even when you need something too.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 10,
+                    "section_num": 2,
+                    "section_title_en": "The Virtue of Altruistic People",
+                    "arabic": "تنبيه الخواطر عن عائشة : ما شَبِعَ رسولُ اللَّهِ صلى اللَّه عليه وآله ثَلاثةَ أيّامٍ مُتَواليةٍ حتّى‏ فارَقَ الدُّنيا ولَو شاءَ لَشَبِعَ ، ولكنَّهُ كانَ يُؤْثِرُ على‏ نَفْسِهِ",
+                    "english": "Aisha narrated, 'The Prophet (SAWA) had never spent three consecutive days having eaten to his full until he left this world, although he could have, had he wanted to; but he used to place others before himself.'",
+                    "simplified_translation": "The Prophet (SAWA) never ate his fill for three days in a row... but he used to put others before himself.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Selflessness",
+                    "child_friendly_notes": "Teaching: The Prophet always shared his food with others before thinking of himself.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 11,
+                    "section_num": 2,
+                    "section_title_en": "The Virtue of Altruistic People",
+                    "arabic": "مجمع البيان عن أبي الطفيل : اشتَرى‏ عليٌّ عليه السلام ثَوباً ، فأعجَبَهُ فتَصدَّقَ بهِ",
+                    "english": "Abu al-Tufayl narrated, 'Ali (AS) bought a gown, which he liked, but he gave it away in charity.'",
+                    "simplified_translation": "Ali (AS) bought a coat that he liked, but he gave it away to the poor.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Charity",
+                    "child_friendly_notes": "Teaching: Even when you really like something, giving it to someone who needs it more is a beautiful thing.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 2,
+            "chapter_title_en": "EMPLOYMENT",
+            "chapter_title_ar": "الإجارة",
+            "hadiths": [
+                {
+                    "hadith_num": 17,
+                    "section_num": 6,
+                    "section_title_en": "Wronging the Worker",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : ظُلمُ الأجِيرِ أجرَهُ مِن الكبائرِ",
+                    "english": "The Prophet (SAWA) said, 'Wronging the worker in his wage is a grave sin.'",
+                    "simplified_translation": "Being unfair to a worker with their pay is a big sin.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Fairness",
+                    "child_friendly_notes": "Teaching: Always pay people fairly for their work. Don't cheat workers.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 18,
+                    "section_num": 7,
+                    "section_title_en": "Informing [The Worker] of Wages and the Etiquette of Payment",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : أعطُوا الأجيرَ أجرَهُ قَبلَ أنْ يَجِفَّ عَرَقُهُ",
+                    "english": "The Prophet (SAWA) said, 'Give the worker his wage before his sweat dries up.'",
+                    "simplified_translation": "Give the worker their pay before their sweat dries.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Prompt payment",
+                    "child_friendly_notes": "Teaching: When someone helps you with work, pay them right away. Don't make them wait.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 5,
+            "chapter_title_en": "THE BROTHER",
+            "chapter_title_ar": "الأخ",
+            "hadiths": [
+                {
+                    "hadith_num": 44,
+                    "section_num": 20,
+                    "section_title_en": "The Believers Are Brothers",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : رُبَّ أخٍ لَم تَلِدْهُ اُمُّكَ",
+                    "english": "Imam Ali (AS) said, 'Many a brother was not given birth by your own mother.'",
+                    "simplified_translation": "You can have a brother that your mother didn't give birth to.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Friendship",
+                    "child_friendly_notes": "Teaching: Your best friends can be like brothers and sisters to you, even if you're not related.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 47,
+                    "section_num": 20,
+                    "section_title_en": "The Believers Are Brothers",
+                    "arabic": "الإمامُ الصّادقُ عليه السلام: المؤمنُ أخو المؤمنِ كالجَسَدِ الواحدِ، إنِ اشتكَى‏ شيئاً مِنهُ وَجَدَ ألمَ ذلكَ في سائرِ جسدِهِ",
+                    "english": "Imam al-Sadiq (AS) said, 'A believer is the brother of another believer, like a single body. If any part of him suffers, he will feel its pain in his entire body.'",
+                    "simplified_translation": "A believer is the brother of another believer, like one body. If any part of him hurts, he feels its pain in his whole body.",
+                    "speaker": "Imam al-Sadiq (AS)",
+                    "theme": "Empathy",
+                    "child_friendly_notes": "Teaching: When your friend is sad or hurt, you should feel it too and try to help them.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 48,
+                    "section_num": 21,
+                    "section_title_en": "Increasing the Number of True Brothers",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : استكْثِروا مِن الإخوانِ",
+                    "english": "The Prophet (SAWA) said, 'Seek to increase your brothers [i.e. believing friends].'",
+                    "simplified_translation": "Try to have many brothers [friends].",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Making friends",
+                    "child_friendly_notes": "Teaching: It's good to make many friends!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 49,
+                    "section_num": 21,
+                    "section_title_en": "Increasing the Number of True Brothers",
+                    "arabic": "الإمام عليٌّ عليه السلام : عَلَيكَ بإخوانِ الصِّدْقِ فأكْثِرْ مِنِ اكتِسابِهِم؛ فإنَّهُم عُدّةٌ عِندَ الرَّخاءِ ، وجُنّةٌ عِندَ البَلاءِ",
+                    "english": "Imam Ali (AS) said, 'Adopt [the friendship of] true brothers and increase in your acquisition of them, for they are an asset in times of prosperity, and a shield during afflictions.'",
+                    "simplified_translation": "Make true friends and get more of them, for they are a help in good times and a shield in hard times.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "True friendship",
+                    "child_friendly_notes": "Teaching: Good friends help you when times are good and protect you when times are hard.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 63,
+                    "section_num": 26,
+                    "section_title_en": "Informing One's Brother of One's Love",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : إذا أحبَّ أحدُكُم صاحِبَهُ أو أخاهُ فليُعْلِمْهُ",
+                    "english": "The Prophet (SAWA) said, 'When one of you likes his companion or brother, he should let him know.'",
+                    "simplified_translation": "When one of you likes his friend or brother, he should tell him.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Expressing love",
+                    "child_friendly_notes": "Teaching: Tell your friends that you like them! It makes them happy.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 6,
+            "chapter_title_en": "GOOD MANNERS",
+            "chapter_title_ar": "الأدب",
+            "hadiths": [
+                {
+                    "hadith_num": 115,
+                    "section_num": 43,
+                    "section_title_en": "The Virtue of Good Manners",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الأدبُ كمالُ الرَّجُلِ",
+                    "english": "Imam Ali (AS) said, 'Good manners are the perfection of man.'",
+                    "simplified_translation": "Good manners are what make a person perfect.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Manners",
+                    "child_friendly_notes": "Teaching: Having good manners makes you a better person.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 118,
+                    "section_num": 43,
+                    "section_title_en": "The Virtue of Good Manners",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : خيرُ ما وَرّثَ الآباءُ الأبناءَ الأدبُ",
+                    "english": "Imam Ali (AS) said, 'The best inheritance parents bequeath their progeny are good manners.'",
+                    "simplified_translation": "The best thing parents leave for their children is good manners.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Family values",
+                    "child_friendly_notes": "Teaching: The best gift parents can give their children is teaching them good manners.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 119,
+                    "section_num": 43,
+                    "section_title_en": "The Virtue of Good Manners",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : إنّ النّاسَ إلى صالحِ الأدبِ أحْوَجُ مِنهُم إلى‏ الفِضّةِ والذَّهَبِ",
+                    "english": "Imam Ali (AS) said, 'People need good manners more than gold and silver.'",
+                    "simplified_translation": "People need good manners more than gold and silver.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Values",
+                    "child_friendly_notes": "Teaching: Good manners are more valuable than money!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 125,
+                    "section_num": 43,
+                    "section_title_en": "The Virtue of Good Manners",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : زِينتُكُم الأدبُ",
+                    "english": "Imam Ali (AS) said, 'Good manners are your adornment.'",
+                    "simplified_translation": "Good manners are your decoration.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Character",
+                    "child_friendly_notes": "Teaching: Good manners make you beautiful on the inside.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 147,
+                    "section_num": 50,
+                    "section_title_en": "Encouraging the Teaching of Good Manners to the Family",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : أكرِمُوا أولادَكُم وأحْسِنوا آدابَهُم",
+                    "english": "The Prophet (SAWA) said, 'Honour your children and refine their manners.'",
+                    "simplified_translation": "Respect your children and improve their manners.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Parenting",
+                    "child_friendly_notes": "Teaching: Parents should treat children with respect and teach them good behavior.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 8,
+            "chapter_title_en": "HARM",
+            "chapter_title_ar": "الإيذاء",
+            "hadiths": [
+                {
+                    "hadith_num": 171,
+                    "section_num": 58,
+                    "section_title_en": "Avoiding Harming People",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : كُفَّ أذاكَ عنِ النّاسِ ؛ فإنّهُ صَدَقةٌ تَصّدَّقُ بها عَلى‏ نَفْسِكَ",
+                    "english": "The Prophet (SAWA) said, 'Abstain from harming others for this is your charity towards yourself.'",
+                    "simplified_translation": "Stop hurting others, for this is a charity to yourself.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Kindness",
+                    "child_friendly_notes": "Teaching: Don't hurt others. Being nice to people is like giving a gift to yourself.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 173,
+                    "section_num": 59,
+                    "section_title_en": "Avoiding Harming Even the Ants",
+                    "arabic": "الإمامُ الصّادقُ عليه السلام : فاز واللَّهِ الأبرارُ ، أتدري مَن هُم؟ هُمُ الّذينَ لا يُؤذُونَ الذَّرَّ",
+                    "english": "Imam al-Sadiq (AS) said, 'By Allah, the righteous have won indeed! Do not you who they are? They are the ones who do not even harm small ants.'",
+                    "simplified_translation": "The good people have won! Do you know who they are? They are the ones who don't even hurt small ants.",
+                    "speaker": "Imam al-Sadiq (AS)",
+                    "theme": "Kindness to animals",
+                    "child_friendly_notes": "Teaching: Good people are kind to all creatures, even the tiniest ones like ants!",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 10,
+            "chapter_title_en": "FOOD",
+            "chapter_title_ar": "الأكل",
+            "hadiths": [
+                {
+                    "hadith_num": 184,
+                    "section_num": 63,
+                    "section_title_en": "Blessings in Food",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : البَرَكةُ في ثلاثةٍ : الجَماعةِ والثَّريدِ والسَّحُورِ",
+                    "english": "The Prophet (SAWA) said, 'Blessings are in three things: a gathering, tharid [a type of food], and suhur [pre-dawn meal].'",
+                    "simplified_translation": "Blessings are in three things: eating together, Tharid, and Suhur.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Sharing meals",
+                    "child_friendly_notes": "Teaching: Eating together with family and friends brings blessings.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 191,
+                    "section_num": 64,
+                    "section_title_en": "Good Eating Manners",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : الطَّعامُ إذا جُمِعَ فيهِ أربَعُ خِصالٍ فَقَد تَمَّ ... أن يَكونَ مِن حَلالٍ، وأن تَكثُرَ الأيدي عَلَيهِ، وأن يُذْكَرَ اسمُ اللَّهِ في أوَّلِهِ ، ويُحْمَدَ اللَّهُ في آخِرِهِ",
+                    "english": "The Prophet (SAWA) said, 'Food becomes complete when it has four qualities: it is lawful, many hands share it, Allah's name is mentioned at the beginning, and He is praised at its end.'",
+                    "simplified_translation": "Food is complete when it has four things: it is Halal, many hands share it, Allah's name is said at the start, and He is praised at the end.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Eating etiquette",
+                    "child_friendly_notes": "Teaching: Say Bismillah before eating, share food with others, and say Alhamdulillah after.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 11,
+            "chapter_title_en": "AMITY",
+            "chapter_title_ar": "الاُلفة",
+            "hadiths": [
+                {
+                    "hadith_num": 215,
+                    "section_num": 70,
+                    "section_title_en": "There is No Good in Someone Who Does Not Like Others",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله: خِيَارُكُمْ أحاسِنُكُمْ أخْلَاقاً ، الّذِينَ يَألَفُونَ وَيُؤلَفُونَ",
+                    "english": "The Prophet (SAWA) said, 'The best among you are the ones who have the best moral traits, those who like others and are well-liked.'",
+                    "simplified_translation": "The best of you are those with the best character, who like others and are liked.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Being likable",
+                    "child_friendly_notes": "Teaching: Be friendly to others and they will be friendly to you!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 216,
+                    "section_num": 70,
+                    "section_title_en": "There is No Good in Someone Who Does Not Like Others",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : خَيْرُ المُؤْمِنِينَ مَنْ كَانَ مَأْلَفَةً لِلْمُؤْمِنِينَ ، وَلَا خَيْرَ فِيْمَنْ لَا يُؤلَفُ وَلَا يَألَفُ",
+                    "english": "The Prophet (SAWA) said, 'The best of the believers is the one who is loved by the believers, and there is no good to be found in someone who does not like others nor is he liked by them.'",
+                    "simplified_translation": "The best believer is the one who is loved by other believers, and there is no good in someone who doesn't like others and isn't liked by them.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Kindness to others",
+                    "child_friendly_notes": "Teaching: Be the kind of person others enjoy being around.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 14,
+            "chapter_title_en": "EXPECTATION",
+            "chapter_title_ar": "الأمل",
+            "hadiths": [
+                {
+                    "hadith_num": 233,
+                    "section_num": 75,
+                    "section_title_en": "Expectation is a Mercy",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : الأملُ رَحمةٌ لِاُمّتي ، ولَوْلا الأملُ ما أرْضَعَتْ والِدَةٌ وَلَدَها، ولا غَرَسَ غارِسٌ شَجَراً",
+                    "english": "The Prophet (SAWA) said, 'Expectation is a mercy for my community; without expectation no mother would nurse her child, nor would anyone plant a tree.'",
+                    "simplified_translation": "Hope is a mercy for my people; without hope no mother would nurse her child, and no one would plant a tree.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Hope",
+                    "child_friendly_notes": "Teaching: Hope is a good thing! It helps us work hard for our future.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 234,
+                    "section_num": 75,
+                    "section_title_en": "Expectation is a Mercy",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الأملُ رَفيقٌ مُؤْنِسٌ",
+                    "english": "Imam Ali (AS) said, 'Expectation is an amiable companion.'",
+                    "simplified_translation": "Hope is a friendly companion.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Hope",
+                    "child_friendly_notes": "Teaching: Hope is like a friend that keeps you company.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 15,
+            "chapter_title_en": "THE [MUSLIM] COMMUNITY",
+            "chapter_title_ar": "الاُمّة",
+            "hadiths": [
+                {
+                    "hadith_num": 268,
+                    "section_num": 83,
+                    "section_title_en": "The Best of the Muslim Community",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : خَيْرُ اُمّتي مَن إذا سُفِهَ عَلَيْهِمْ احْتَمَلوا ، وإذا جُنِيَ‏عَلَيْهِمْ غَفَروا، وإذا اُوذُوا صَبَروا",
+                    "english": "The Prophet (SAWA) said, 'The best of my community are those who when treated foolishly are tolerant, and when wronged they forgive, and when they are hurt are patient.'",
+                    "simplified_translation": "The best of my people are those who are patient when treated badly, forgive when they are wronged, and are patient when hurt.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Patience and forgiveness",
+                    "child_friendly_notes": "Teaching: Be patient when others are mean to you, and try to forgive them.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 270,
+                    "section_num": 85,
+                    "section_title_en": "Factors that Ensure the Goodness of the Muslim Nation",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : لا تَزالُ اُمّتي بِخَيْرٍ ما تَحابُّوا وأدَّوا الأمانَةَ",
+                    "english": "The Prophet (SAWA) said, 'My nation will continue to thrive as long as they love each other and deliver the trust.'",
+                    "simplified_translation": "My people will continue to be good as long as they love each other and are trustworthy.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Love and honesty",
+                    "child_friendly_notes": "Teaching: Love each other and always be honest and trustworthy.",
+                    "include_on_website": true
+                }
+            ]
+        }
+    ],
+    "total_hadiths_extracted": 27,
+    "chapters_covered": 10,
+    "notes_for_future": "Volume 1 has 92+ chapters. This extraction covers the first ~15 chapters with child-appropriate themes. Additional chapters can be added as needed. Some chapters (like 'Death', 'War', 'Government') contain topics more suitable for older audiences. Updated with simplified translations."
+}

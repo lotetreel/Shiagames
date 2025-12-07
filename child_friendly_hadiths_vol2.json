@@ -1,0 +1,330 @@
+{
+    "source_file": "mizan_al_hikmah_vol2.json",
+    "description": "Child-appropriate hadiths extracted from Mizan al Hikmah Volume 2 (First 10 Chapters: 96-105). Selected based on simple language, positive themes, and actionable teachings.",
+    "curation_notes": "Focused on chapters relevant to children: Prudence (Thinking ahead), Good-doing (Kindness), Jealousy (Character), and Learning. Skipped complex theological debates.",
+    "field_descriptions": {
+        "simplified_translation": "A child-friendly version of the English translation. Leave empty until you add your own simplified version.",
+        "include_on_website": "Set to true to include this hadith on the website. Change to false to exclude it."
+    },
+    "chapters": [
+        {
+            "chapter_num": 96,
+            "chapter_title_en": "THE PROHIBITED (HARAM)",
+            "chapter_title_ar": "الحرام‏",
+            "hadiths": [
+                {
+                    "hadith_num": 1508,
+                    "section_num": 501,
+                    "section_title_en": "Avoiding the Prohibited",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : إذا رَغِبْتَ في المَكارِمِ فاجْتَنِبِ المَحارِمَ",
+                    "english": "Imam Ali (AS) said, 'If you wish for noble traits, then avoid the prohibited things.'",
+                    "simplified_translation": "If you want good qualities, stay away from forbidden things.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Self-discipline",
+                    "child_friendly_notes": "Teaching: To be a good person, stay away from things that are forbidden.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1509,
+                    "section_num": 501,
+                    "section_title_en": "Avoiding the Prohibited",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : مِن أحْسَنِ المَكارِمِ تَجَنُّبُ المَحارِمِ",
+                    "english": "Imam Ali (AS) said, 'One of the best noble traits is the avoidance of prohibited things.'",
+                    "simplified_translation": "One of the best qualities is staying away from forbidden things.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Character",
+                    "child_friendly_notes": "Teaching: Staying away from bad things makes you noble.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 98,
+            "chapter_title_en": "PRUDENCE",
+            "chapter_title_ar": "الحزم‏",
+            "hadiths": [
+                {
+                    "hadith_num": 1524,
+                    "section_num": 506,
+                    "section_title_en": "The Value of Prudence",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : التَّدْبيرُ قَبلَ العَملِ يُؤْمِنُكَ مِن النَّدَمِ",
+                    "english": "Imam Ali (AS) said, 'Planning before action will preserve you from regret.'",
+                    "simplified_translation": "Planning before acting saves you from regret.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Planning",
+                    "child_friendly_notes": "Teaching: Think and plan before you do something so you don't wish you hadn't done it later.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1525,
+                    "section_num": 506,
+                    "section_title_en": "The Value of Prudence",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : أعْقَلُ النّاسِ أنْظَرُهُم في العَواقِبِ",
+                    "english": "Imam Ali (AS) said, 'The most intelligent of people is he who looks further into the consequences.'",
+                    "simplified_translation": "The smartest person is the one who thinks about what happens next.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Wisdom",
+                    "child_friendly_notes": "Teaching: Smart people think about what will happen *after* they do something.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1530,
+                    "section_num": 509,
+                    "section_title_en": "The Interpretation of Prudence",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الحَزمُ النَّظَرُ في العَواقِبِ ، ومُشاوَرَةُ ذَوي العُقولِ",
+                    "english": "Imam Ali (AS) said, 'Prudence is careful consideration of the consequences and consultation of people of reason.'",
+                    "simplified_translation": "Being wise means thinking about the results and asking smart people for advice.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Consultation",
+                    "child_friendly_notes": "Teaching: It's smart to think about what will happen and ask wise people for advice.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 99,
+            "chapter_title_en": "SORROW",
+            "chapter_title_ar": "الحزن‏",
+            "hadiths": [
+                {
+                    "hadith_num": 1555,
+                    "section_num": 514,
+                    "section_title_en": "Overcoming for Sorrow",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : غَسْلُ الثِّيابِ يُذهِبُ الهَمَّ والحُزنَ",
+                    "english": "Imam Ali (AS) said, 'Washing clothes takes away worry and sorrow.'",
+                    "simplified_translation": "Washing clothes takes away sadness and worry.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Cleanliness and Mood",
+                    "child_friendly_notes": "Teaching: Keeping clean and doing simple chores like washing clothes can make you feel happier!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1552,
+                    "section_num": 514,
+                    "section_title_en": "Overcoming for Sorrow",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : قَولُ : «لا حَولَ ولا قُوّةَ إلّا باللَّهِ» فيهِ شِفاءٌ مِن تِسعَةٍ وتِسْعينَ داءً ، أدْناها الهَمُّ",
+                    "english": "The Prophet (SAWA) said, 'There is remedy in the statement “There is no might or power save in Allah” (la hawla wa la quwwata illa billah) for ninety-nine ailments, the least of them being anxiety.'",
+                    "simplified_translation": "Saying 'There is no power except with Allah' cures ninety-nine problems, the smallest is worry.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Remembrance of Allah",
+                    "child_friendly_notes": "Teaching: Saying 'La hawla wa la quwwata illa billah' helps you feel better when you are worried.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 100,
+            "chapter_title_en": "THE ACCOUNT",
+            "chapter_title_ar": "الحساب‏",
+            "hadiths": [
+                {
+                    "hadith_num": 1567,
+                    "section_num": 518,
+                    "section_title_en": "Enjoinment of Accounting for One's Self",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : حاسِبوا أنْفُسَكُم قَبلَ أنْ تُحاسَبوا",
+                    "english": "The Prophet (SAWA) said, 'Take account of your selves before you are held to account.'",
+                    "simplified_translation": "Check your own actions before you are checked by others.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Self-reflection",
+                    "child_friendly_notes": "Teaching: Check your own actions and behavior to make sure you are being good, before someone else checks them.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1577,
+                    "section_num": 521,
+                    "section_title_en": "That Which One is Not Accountable For",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : مَن ذَكَرَ اسمَ اللَّهِ على‏ الطَّعامِ لَم يُسألْ عن نَعيمِ ذلكَ الطَّعامِ أبداً",
+                    "english": "Imam Ali (AS) said, 'Whoever utters the name of Allah on some food that he eats will never be asked [to account for] the bounty of that food.'",
+                    "simplified_translation": "Anyone who says 'Bismillah' on food will not be asked about that food.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Gratitude",
+                    "child_friendly_notes": "Teaching: Always say 'Bismillah' before you eat!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1582,
+                    "section_num": 523,
+                    "section_title_en": "That Which Will Make the Account Easier",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : حَسِّنْ خُلقَكَ يُخَفِّفِ اللَّهُ حِسابَكَ",
+                    "english": "The Prophet (SAWA) said, 'Improve your temperament, and Allah will lighten your account.'",
+                    "simplified_translation": "Improve your character, and Allah will make your judgment easy.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Good Behavior",
+                    "child_friendly_notes": "Teaching: Being in a good mood and acting nicely makes things easier for you.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 101,
+            "chapter_title_en": "JEALOUSY",
+            "chapter_title_ar": "الحسد",
+            "hadiths": [
+                {
+                    "hadith_num": 1607,
+                    "section_num": 529,
+                    "section_title_en": "THE HARMS OF JEALOUSY",
+                    "arabic": "الإمامُ الباقرُ عليه السلام : إنَّ الحَسَد لَيَأكُلُ الإيمانَ كما تَأكُلُ النّارُ الحَطَبَ",
+                    "english": "Imam al-Baqir (AS) said, 'Jealousy consumes faith like fire consumes dry wood.'",
+                    "simplified_translation": "Jealousy burns up faith just like fire burns up dry wood.",
+                    "speaker": "Imam al-Baqir (AS)",
+                    "theme": "Jealousy",
+                    "child_friendly_notes": "Teaching: Jealousy damages your good character just like fire burns up wood. Don't be jealous!",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1601,
+                    "section_num": 529,
+                    "section_title_en": "THE HARMS OF JEALOUSY",
+                    "arabic": "الإمامُ عليٌّ عليه السلام : الحاسِدُ يَرى‏ أنَّ زَوالَ النِّعمَةِ عَمَّن يَحسُدُهُ نِعْمَةٌ علَيهِ",
+                    "english": "Imam Ali (AS) said, 'The jealous one sees a loss for the one he is jealous of as a gain for himself.'",
+                    "simplified_translation": "The jealous person thinks that if someone else loses something, he gains something.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Jealousy",
+                    "child_friendly_notes": "Teaching: A jealous person feels happy when others lose something, which is very mean.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1609,
+                    "section_num": 529,
+                    "section_title_en": "THE HARMS OF JEALOUSY",
+                    "arabic": "الإمامُ الصّادقُ عليه السلام : قالَ لُقمانُ لابنِهِ : للحاسِدِ ثَلاثُ عَلاماتٍ : يَغْتابُ إذا غابَ ، ويَتَملّقُ إذا شَهِدَ ، ويَشْمَتُ بالمُصيبَةِ",
+                    "english": "Imam al-Sadiq (AS) said, 'Luqman told his son, 'There are three signs of the jealous person: he backbites someone in his absence, flatters him in his presence, and rejoices at the misery of others.'",
+                    "simplified_translation": "There are three signs of a jealous person: he talks bad behind your back, is fake nice to your face, and is happy when you are sad.",
+                    "speaker": "Imam al-Sadiq (AS)",
+                    "theme": "Signs of Jealousy",
+                    "child_friendly_notes": "Teaching: Don't talk behind people's backs, don't be fake nice, and never be happy when something bad happens to someone else.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 102,
+            "chapter_title_en": "REGRET",
+            "chapter_title_ar": "الندامة",
+            "hadiths": [
+                {
+                    "hadith_num": 1612,
+                    "section_num": 530,
+                    "section_title_en": "Regret",
+                    "arabic": "الإمامُ الصّادقُ عليه السلام : إنّ أعظَمَ النّاسِ يَومَ القِيامَةِ ومَشِيّاً عليهِ مَن وَصفَ عَدْلاً ثُمَّ خالَفَهُ إلى‏ غَيرِهِ",
+                    "english": "Imam al-Sadiq (AS) said, 'The most regretful person on the Day of Resurrection will be the man who speaks of justice yet acts in opposition to it with others.'",
+                    "simplified_translation": "The person with the most regret is the one who talks about being fair but acts unfairly.",
+                    "speaker": "Imam al-Sadiq (AS)",
+                    "theme": "Hypocrisy",
+                    "child_friendly_notes": "Teaching: Practice what you preach! Don't tell others to be fair if you aren't fairness yourself.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 103,
+            "chapter_title_en": "THE GOOD DEEDS",
+            "chapter_title_ar": "الحسنة",
+            "hadiths": [
+                {
+                    "hadith_num": 1613,
+                    "section_num": 531,
+                    "section_title_en": "Good Deeds",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : وَجَدْتُ الحَسَنةَ نُوراً في القَلبِ ، وزَيْناً في الوَجْهِ ، وقُوّةً في العَملِ",
+                    "english": "The Prophet (SAWA) said, 'I have found the good deed to be a light in the heart, an adornment on the face, and strength in action.'",
+                    "simplified_translation": "I have found that a good deed is a light in the heart, a decoration on the face, and strength in action.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Inner Light",
+                    "child_friendly_notes": "Teaching: Doing good deeds makes your heart shine and your face look beautiful.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 104,
+            "chapter_title_en": "GOOD-DOING",
+            "chapter_title_ar": "الإحسان",
+            "hadiths": [
+                {
+                    "hadith_num": 1616,
+                    "section_num": 532,
+                    "section_title_en": "Meaning of Good-Doing",
+                    "arabic": "النَّبيَّ صلى اللَّه عليه وآله ... عنِ الإحْسانِ ، فقالَ : أنْ تَعبُدَ اللَّهَ كأنَّكَ تَراهُ",
+                    "english": "The Prophet (SAWA) said about good-doing: 'It is to worship Allah as if you see Him.'",
+                    "simplified_translation": "It is to worship Allah as if you can see Him.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Worship",
+                    "child_friendly_notes": "Teaching: Be so sincere when you pray that it feels like you can see Allah.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1618,
+                    "section_num": 532,
+                    "section_title_en": "Effects of Good-Doing",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : جُبِلَتِ القُلوبُ على‏ حُبِّ مَن أحسَنَ إلَيها",
+                    "english": "The Prophet (SAWA) said, 'The hearts have been predisposed to love those who do good to them.'",
+                    "simplified_translation": "Hearts are made to love those who are good to them.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Kindness",
+                    "child_friendly_notes": "Teaching: If you are nice to people, they will naturally love you.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1622,
+                    "section_num": 532,
+                    "section_title_en": "Effects of Good-Doing",
+                    "arabic": "الإمامُ عليٌّ عليه السلام: مَن كَثُرَ إحْسانُهُ أحَبَّهُ إخْوانُهُ.",
+                    "english": "Imam Ali (AS) said, 'He whose good-doing is much his brethren will love him.'",
+                    "simplified_translation": "Whoever does a lot of good, his friends will love him.",
+                    "speaker": "Imam Ali (AS)",
+                    "theme": "Friendship",
+                    "child_friendly_notes": "Teaching: Do lots of good things and your friends will love you.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1624,
+                    "section_num": 532,
+                    "section_title_en": "Doing Good to the Wrongdoer",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : أحْسِنْ إلى‏ مَن أساءَ إلَيكَ",
+                    "english": "The Prophet (SAWA) said, 'Do good unto the one who has wronged you.'",
+                    "simplified_translation": "Do good to the one who treated you badly.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Forgiveness",
+                    "child_friendly_notes": "Teaching: Even if someone is mean to you, be nice to them. That is very brave.",
+                    "include_on_website": true
+                }
+            ]
+        },
+        {
+            "chapter_num": 105,
+            "chapter_title_en": "MEMORIZING",
+            "chapter_title_ar": "الحفظ",
+            "hadiths": [
+                {
+                    "hadith_num": 1628,
+                    "section_num": 533,
+                    "section_title_en": "Memorizing",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : مَثَلُ الّذي يَتَعلّمُ في صِغَرهِ كالنَّقْشِ في الحَجَرِ",
+                    "english": "The Prophet (SAWA) said, 'The similitude of one who learns in his childhood is like carving on stone.'",
+                    "simplified_translation": "Learning when you are young is like carving into stone.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Learning",
+                    "child_friendly_notes": "Teaching: What you learn when you are young stays with you forever, like a carving in a stone.",
+                    "include_on_website": true
+                },
+                {
+                    "hadith_num": 1629,
+                    "section_num": 533,
+                    "section_title_en": "Memorizing",
+                    "arabic": "رسولُ اللَّهِ صلى اللَّه عليه وآله : ثلاثةٌ يُذهِبنَ النِّسيانَ ويُحْدِثْنَ الذِّكْرَ : قِراءةُ القُرآنِ ، والسِّواكُ ، والصِّيامُ",
+                    "english": "The Prophet (SAWA) said, 'Three things eliminate forgetfulness and incite remembrance: recitation of the Qur'an, brushing the teeth, and fasting.'",
+                    "simplified_translation": "Three things stop forgetfulness: reading the Quran, brushing teeth, and fasting.",
+                    "speaker": "The Prophet (SAWA)",
+                    "theme": "Healthy Habits",
+                    "child_friendly_notes": "Teaching: Reading Quran, brushing your teeth, and fasting help your brain work better!",
+                    "include_on_website": true
+                }
+            ]
+        }
+    ],
+    "total_hadiths_extracted": 20,
+    "chapters_covered": 10,
+    "extraction_range": "Chapters 96-105",
+    "next_extraction_start": 106
+}
